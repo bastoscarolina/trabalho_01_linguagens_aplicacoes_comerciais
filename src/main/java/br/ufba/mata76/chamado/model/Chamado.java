@@ -43,4 +43,10 @@ public class Chamado {
     public String getSetor(){return setor;}
     public Prioridade getPrioridade (){return prioridade;}
     public Status getStatus(){return status;}
+
+    public void setTitulo(String titulo){this.titulo = titulo;}
+    public void setSolicitante(String solicitante){this.solicitante = solicitante;}
+    public void setSetor(String setor){this.setor = setor;}
+    public void setPrioridade (Prioridade prioridade){this.prioridade = prioridade;}
+    public void setStatus(Status status){this.status = status;}
 }

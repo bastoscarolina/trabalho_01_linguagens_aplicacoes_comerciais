@@ -7,9 +7,9 @@ import br.ufba.mata76.chamado.model.Prioridade;
 import br.ufba.mata76.chamado.model.Status;
 
 public interface ChamadoRepository extends JpaRepository<Chamado, Integer> {
-    List<Chamado> findByTituloContainingIgnoreCaseOrderById(String titulo);
-    List<Chamado> findBySetorContainingIgnoreCaseOrderById(String setor);
-    List<Chamado> findByPrioridadeAndStatusNotOrderById(Prioridade prioridade, Status status);
-    List<Chamado> findByPrioridadeInOrderById(List<Prioridade> prioridades);
-    Integer countByStatus(Status status);
+    List<Chamado> findByTituloContainingIgnoreCase(String titulo);
+    List<Chamado> findBySetorContainingIgnoreCase(String setor);
+    List<Chamado> findByPrioridadeAndStatusNot(Prioridade prioridade, Status status);
+    List<Chamado> findByPrioridade(Prioridade prioridade);
+    Long countByStatus(Status status);
 }
